@@ -1,20 +1,15 @@
-import React, { useState, useEffect } from 'react';
+import { useState, useEffect, useCallback } from 'react';
 import { Upload, FileText, CheckCircle, Database, ShieldAlert, Loader } from 'lucide-react';
 import { api } from '../services/api';
 
 export default function DocumentManager() {
   const [documents, setDocuments] = useState([]);
   const [dragActive, setDragActive] = useState(false);
-  const [isLoading, setIsLoading] = useState(false);
+  const [isLoading, setIsLoading] = useState(true);
   const [isUploading, setIsUploading] = useState(false);
   const [message, setMessage] = useState({ text: '', type: '' });
 
-  useEffect(() => {
-    fetchDocuments();
-  }, []);
-
-  const fetchDocuments = async () => {
-    setIsLoading(true);
+  const fetchDocuments = useCallback(async () => {
     try {
       const data = await api.getDocuments();
       setDocuments(data || []);
@@ -23,7 +18,12 @@ export default function DocumentManager() {
     } finally {
       setIsLoading(false);
     }
-  };
+  }, []);
+
+  useEffect(() => {
+    // eslint-disable-next-line react-hooks/set-state-in-effect
+    fetchDocuments();
+  }, [fetchDocuments]);
 
   const handleDrag = (e) => {
     e.preventDefault();
@@ -73,6 +73,7 @@ export default function DocumentManager() {
           text: `Successfully ingested "${title}" into ${res.chunks_count} chunks.`,
           type: 'success'
         });
+        setIsLoading(true);
         fetchDocuments();
       } catch (err) {
         console.error('Document ingestion failed', err);

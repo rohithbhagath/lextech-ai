@@ -1,5 +1,4 @@
-import React from 'react';
-import { X, ExternalLink, Calendar, MapPin, Award } from 'lucide-react';
+import { X, Calendar, MapPin, Award } from 'lucide-react';
 
 export default function SourceSidebar({ sources, onClose }) {
   if (!sources || sources.length === 0) return null;

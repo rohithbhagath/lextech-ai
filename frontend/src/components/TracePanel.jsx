@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import { useState, useEffect } from 'react';
 import { X, Play, ShieldAlert, Cpu, Terminal } from 'lucide-react';
 import { api } from '../services/api';
 
@@ -8,24 +8,24 @@ export default function TracePanel({ sessionId, onClose }) {
   const [error, setError] = useState('');
 
   useEffect(() => {
+    const fetchTraces = async () => {
+      setIsLoading(true);
+      setError('');
+      try {
+        const data = await api.getTrace(sessionId);
+        setTraces(data || []);
+      } catch (err) {
+        console.error('Failed to load trace details', err);
+        setError('Trace records not found for this execution session.');
+      } finally {
+        setIsLoading(false);
+      }
+    };
+
     if (sessionId) {
       fetchTraces();
     }
   }, [sessionId]);
-
-  const fetchTraces = async () => {
-    setIsLoading(true);
-    setError('');
-    try {
-      const data = await api.getTrace(sessionId);
-      setTraces(data || []);
-    } catch (err) {
-      console.error('Failed to load trace details', err);
-      setError('Trace records not found for this execution session.');
-    } finally {
-      setIsLoading(false);
-    }
-  };
 
   if (!sessionId) return null;
 

@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import { useState, useEffect } from 'react';
 import Sidebar from './components/Sidebar';
 import ChatInterface from './components/ChatInterface';
 import SourceSidebar from './components/SourceSidebar';
@@ -16,24 +16,24 @@ export default function App() {
   const [traceSessionId, setTraceSessionId] = useState(null);
 
   useEffect(() => {
+    const autoGenToken = async () => {
+      try {
+        // Auto issue an admin role token by default so they can test ingestion & queries immediately
+        const data = await api.getToken(null, 'admin');
+        localStorage.setItem('access_token', data.access_token);
+        localStorage.setItem('user_role', data.role);
+        localStorage.setItem('user_id', data.user_id);
+      } catch (err) {
+        console.error('Auto startup token failed', err);
+      }
+    };
+
     // Generate standard testing token on startup if none is set
     const token = localStorage.getItem('access_token');
     if (!token) {
       autoGenToken();
     }
   }, []);
-
-  const autoGenToken = async () => {
-    try {
-      // Auto issue an admin role token by default so they can test ingestion & queries immediately
-      const data = await api.getToken(null, 'admin');
-      localStorage.setItem('access_token', data.access_token);
-      localStorage.setItem('user_role', data.role);
-      localStorage.setItem('user_id', data.user_id);
-    } catch (err) {
-      console.error('Auto startup token failed', err);
-    }
-  };
 
   const handleSelectSources = (sources) => {
     setActiveSources(sources);

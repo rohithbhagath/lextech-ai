@@ -1,5 +1,5 @@
-import React, { useState, useEffect } from 'react';
-import { Play, FileText, Download, Filter, Search, Award, RefreshCw, AlertCircle, CheckCircle } from 'lucide-react';
+import { useState, useEffect } from 'react';
+import { Play, FileText, Download, Filter, Search, Award, RefreshCw } from 'lucide-react';
 import { api } from '../services/api';
 
 export default function EvaluationDashboard() {
@@ -11,29 +11,28 @@ export default function EvaluationDashboard() {
   const [isTriggering, setIsTriggering] = useState(false);
   const [runStatus, setRunStatus] = useState(null);
 
-  const fetchResults = async () => {
-    try {
-      setLoading(true);
-      const res = await api.getEvaluationResults();
-      setData(res);
-      if (res.status) {
-        setRunStatus(res.status);
-      }
-    } catch (err) {
-      console.error('Error fetching evaluation results:', err);
-    } finally {
-      setLoading(false);
-    }
-  };
-
   useEffect(() => {
+    const fetchResults = async () => {
+      try {
+        const res = await api.getEvaluationResults();
+        setData(res);
+        if (res.status) {
+          setRunStatus(res.status);
+        }
+      } catch (err) {
+        console.error('Error fetching evaluation results:', err);
+      } finally {
+        setLoading(false);
+      }
+    };
+
     fetchResults();
   }, []);
 
   const handleTriggerRun = async () => {
     setIsTriggering(true);
     try {
-      const res = await api.runEvaluation(true); // force offline calculation for speed and reliability
+      await api.runEvaluation(true); // force offline calculation for speed and reliability
       setRunStatus({ is_running: true, message: 'Evaluation run queued.' });
       
       // Poll status every 3 seconds for completion
@@ -46,7 +45,7 @@ export default function EvaluationDashboard() {
             setRunStatus(checkRes.status);
             setIsTriggering(false);
           }
-        } catch (pollErr) {
+        } catch {
           clearInterval(interval);
           setIsTriggering(false);
         }

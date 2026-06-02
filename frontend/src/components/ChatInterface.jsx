@@ -1,10 +1,9 @@
-import React, { useState, useRef, useEffect } from 'react';
+import { useState, useRef, useEffect } from 'react';
 import { Send, FileText, Activity, AlertCircle, RefreshCw, Star } from 'lucide-react';
 import { api } from '../services/api';
 
 export default function ChatInterface({
   onSelectSources,
-  onSelectSessionId,
   setViewTraceSessionId
 }) {
   const [query, setQuery] = useState('');
@@ -72,7 +71,7 @@ export default function ChatInterface({
       streamResponse(response.answer_text, assistantMsgId);
 
     } catch (err) {
-      logger.error('Query submit failed', err);
+      console.error('Query submit failed', err);
       setMessages((prev) => [
         ...prev,
         {

@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import { useState } from 'react';
 import { ShieldCheck, RefreshCw, Key, ToggleLeft, ToggleRight } from 'lucide-react';
 import { api } from '../services/api';
 
