@@ -1,0 +1,135 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: backend
+  labels:
+    app: lextech
+    tier: backend
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: lextech
+      tier: backend
+  template:
+    metadata:
+      labels:
+        app: lextech
+        tier: backend
+    spec:
+      containers:
+        - name: backend
+          image: ghcr.io/rohithbhagathas/lextech-backend:latest
+          imagePullPolicy: Always
+          ports:
+            - containerPort: 8000
+              name: http
+          env:
+            - name: ENV
+              valueFrom:
+                configMapKeyRef:
+                  name: lextech-config
+                  key: ENV
+            - name: DEBUG
+              valueFrom:
+                configMapKeyRef:
+                  name: lextech-config
+                  key: DEBUG
+            - name: SECRET_KEY
+              valueFrom:
+                secretKeyRef:
+                  name: lextech-secrets
+                  key: SECRET_KEY
+            - name: POSTGRES_HOST
+              valueFrom:
+                configMapKeyRef:
+                  name: lextech-config
+                  key: POSTGRES_HOST
+            - name: POSTGRES_PORT
+              valueFrom:
+                configMapKeyRef:
+                  name: lextech-config
+                  key: POSTGRES_PORT
+            - name: POSTGRES_DB
+              valueFrom:
+                configMapKeyRef:
+                  name: lextech-config
+                  key: POSTGRES_DB
+            - name: POSTGRES_USER
+              valueFrom:
+                secretKeyRef:
+                  name: lextech-secrets
+                  key: POSTGRES_USER
+            - name: POSTGRES_PASSWORD
+              valueFrom:
+                secretKeyRef:
+                  name: lextech-secrets
+                  key: POSTGRES_PASSWORD
+            - name: ELASTICSEARCH_URL
+              valueFrom:
+                configMapKeyRef:
+                  name: lextech-config
+                  key: ELASTICSEARCH_URL
+            - name: VECTOR_DB_PROVIDER
+              valueFrom:
+                configMapKeyRef:
+                  name: lextech-config
+                  key: VECTOR_DB_PROVIDER
+            - name: CHROMA_HOST
+              valueFrom:
+                configMapKeyRef:
+                  name: lextech-config
+                  key: CHROMA_HOST
+            - name: CHROMA_PORT
+              valueFrom:
+                configMapKeyRef:
+                  name: lextech-config
+                  key: CHROMA_PORT
+            - name: ANTHROPIC_API_KEY
+              valueFrom:
+                secretKeyRef:
+                  name: lextech-secrets
+                  key: ANTHROPIC_API_KEY
+            - name: OPENAI_API_KEY
+              valueFrom:
+                secretKeyRef:
+                  name: lextech-secrets
+                  key: OPENAI_API_KEY
+            - name: PYTHONPATH
+              value: "/workspace"
+          livenessProbe:
+            httpGet:
+              path: /health
+              port: 8000
+            initialDelaySeconds: 15
+            periodSeconds: 15
+          readinessProbe:
+            httpGet:
+              path: /ready
+              port: 8000
+            initialDelaySeconds: 15
+            periodSeconds: 15
+          resources:
+            requests:
+              cpu: 100m
+              memory: 256Mi
+            limits:
+              cpu: 500m
+              memory: 512Mi
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: backend
+  labels:
+    app: lextech
+    tier: backend
+spec:
+  ports:
+    - port: 8000
+      targetPort: 8000
+      name: http
+  selector:
+    app: lextech
+    tier: backend
+  type: ClusterIP

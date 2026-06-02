@@ -1,0 +1,175 @@
+name: CI/CD Pipeline
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
+
+permissions:
+  contents: read
+  packages: write
+
+jobs:
+  # --- 1. LINT STAGE ---
+  lint:
+    name: Lint & Code Quality Checks
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      # Python Linting
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: "pip"
+
+      - name: Install Linting dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install black isort flake8
+
+      - name: Run Black formatter check
+        run: black --check backend/app
+
+      - name: Run Isort imports check
+        run: isort --check-only backend/app
+
+      - name: Run Flake8 linter check
+        run: flake8 backend/app --count --select=E9,F63,F7,F82 --show-source --statistics
+
+      # Frontend Linting
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: "npm"
+          cache-dependency-path: frontend/package.json
+
+      - name: Install Frontend dependencies
+        run: npm ci
+        working-directory: frontend
+
+      - name: Run Frontend linting check
+        run: npm run lint
+        working-directory: frontend
+
+  # --- 2. TEST STAGE ---
+  test:
+    name: Backend Unit Tests
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: "pip"
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Run Pytest suite
+        run: PYTHONPATH=. pytest
+        env:
+          ENV: testing
+          DEBUG: "true"
+
+  # --- 3. BUILD & PUSH STAGE ---
+  build-and-push:
+    name: Build & Push Docker Images
+    needs: [lint, test]
+    runs-on: ubuntu-latest
+    if: github.ref == 'refs/heads/main' && github.event_name == 'push'
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Docker Buildx
+        uses: docker/setup-buildx-action@v3
+
+      - name: Log in to GitHub Container Registry (GHCR)
+        uses: docker/login-action@v3
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+
+      # Lowercase the repository name for Docker tagging
+      - name: Convert Repo Name to Lowercase
+        id: string
+        run: |
+          echo "repo_name=$(echo '${{ github.repository }}' | tr '[:upper:]' '[:lower:]')" >> $GITHUB_OUTPUT
+
+      # Build and Push Backend API
+      - name: Build and push Backend Docker image
+        uses: docker/build-push-action@v5
+        with:
+          context: ./backend
+          file: ./backend/Dockerfile
+          push: true
+          tags: |
+            ghcr.io/${{ steps.string.outputs.repo_name }}/lextech-backend:latest
+            ghcr.io/${{ steps.string.outputs.repo_name }}/lextech-backend:${{ github.sha }}
+          cache-from: type=gha
+          cache-to: type=gha,mode=max
+
+      # Build and Push Frontend UI
+      - name: Build and push Frontend Docker image
+        uses: docker/build-push-action@v5
+        with:
+          context: ./frontend
+          file: ./frontend/Dockerfile
+          push: true
+          tags: |
+            ghcr.io/${{ steps.string.outputs.repo_name }}/lextech-frontend:latest
+            ghcr.io/${{ steps.string.outputs.repo_name }}/lextech-frontend:${{ github.sha }}
+          cache-from: type=gha
+          cache-to: type=gha,mode=max
+
+  # --- 4. DEPLOY STAGE ---
+  deploy:
+    name: Deploy to Kubernetes
+    needs: [build-and-push]
+    runs-on: ubuntu-latest
+    if: github.ref == 'refs/heads/main' && github.event_name == 'push'
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Kubectl context
+        uses: azure/k8s-set-context@v4
+        with:
+          method: kubeconfig
+          kubeconfig: ${{ secrets.KUBE_CONFIG_DATA }}
+
+      # Lowercase the repository name for Docker image paths
+      - name: Convert Repo Name to Lowercase
+        id: string
+        run: |
+          echo "repo_name=$(echo '${{ github.repository }}' | tr '[:upper:]' '[:lower:]')" >> $GITHUB_OUTPUT
+
+      # Apply configmaps, secrets, and deployments
+      - name: Deploy Kubernetes Manifests
+        run: |
+          kubectl apply -f k8s/
+
+      # Dynamically set active git SHA image tag in deployments for zero-downtime rolling updates
+      - name: Update Deployment Images
+        run: |
+          kubectl set image deployment/backend backend=ghcr.io/${{ steps.string.outputs.repo_name }}/lextech-backend:${{ github.sha }}
+          kubectl set image deployment/frontend frontend=ghcr.io/${{ steps.string.outputs.repo_name }}/lextech-frontend:${{ github.sha }}
+
+      # Validate zero-downtime rollouts succeed
+      - name: Verify Rollout Status
+        run: |
+          kubectl rollout status deployment/backend --timeout=120s
+          kubectl rollout status deployment/frontend --timeout=120s

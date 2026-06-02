@@ -1,0 +1,1712 @@
+{
+  "timestamp": "2026-06-02T18:22:17.479012",
+  "aggregated": {
+    "faithfulness": 0.61,
+    "context_recall": 0.55,
+    "context_precision": 0.99,
+    "answer_relevance": 0.92
+  },
+  "results": [
+    {
+      "id": "eval-001",
+      "category": "Corporate Law",
+      "jurisdiction": "New York",
+      "query": "What are the requirements for a shareholder quorum under New York General Corporation Law Section 217?",
+      "contexts": [
+        "Under Section 217 of the New York corporation code, a shareholder quorum consists of a majority of shares entitled to vote unless the certificate of incorporation or bylaws specify a different threshold, which can never be less than one-third of the total voting shares."
+      ],
+      "answer": "According to Section 217 in New York, a quorum requires a majority of voting shares, though bylaws can lower this to no less than one-third of shares entitled to vote.",
+      "ground_truth": "Under New York Corporation Law Section 217, a quorum defaults to a majority of shares entitled to vote, but bylaws/certificate of incorporation can adjust it down to a minimum limit of one-third.",
+      "metrics": {
+        "faithfulness": 0.81,
+        "context_recall": 0.73,
+        "context_precision": 1.0,
+        "answer_relevance": 0.93
+      }
+    },
+    {
+      "id": "eval-002",
+      "category": "Contract Disputes",
+      "jurisdiction": "California",
+      "query": "Is a waiver of consequential damages enforceable in a commercial agreement in California?",
+      "contexts": [
+        "Under California contract law, clauses waiving consequential damages are generally enforceable between sophisticated commercial entities unless found to be unconscionable or in violation of public policy."
+      ],
+      "answer": "Waivers of consequential damages are enforceable in commercial contracts in California unless they are unconscionable or violate public policy.",
+      "ground_truth": "Waivers of consequential damages are valid and enforceable in commercial transactions under California law, barring unconscionability or public policy conflicts.",
+      "metrics": {
+        "faithfulness": 0.78,
+        "context_recall": 0.61,
+        "context_precision": 1.0,
+        "answer_relevance": 1.0
+      }
+    },
+    {
+      "id": "eval-003",
+      "category": "Intellectual Property",
+      "jurisdiction": "US Federal",
+      "query": "How is a trade secret protected under the US Federal Defend Trade Secrets Act (DTSA)?",
+      "contexts": [
+        "The DTSA (US Federal law) protects trade secrets if the owner took reasonable measures to keep the information secret and the information derives independent economic value from not being generally known."
+      ],
+      "answer": "Under the DTSA, trade secrets are protected if they have economic value from secrecy and the owner takes reasonable steps to maintain that secrecy.",
+      "ground_truth": "The federal Defend Trade Secrets Act (DTSA) protects information that derives economic value from secrecy, provided reasonable security measures are taken to maintain confidentiality.",
+      "metrics": {
+        "faithfulness": 0.56,
+        "context_recall": 0.57,
+        "context_precision": 1.0,
+        "answer_relevance": 0.99
+      }
+    },
+    {
+      "id": "eval-004",
+      "category": "Civil Liability",
+      "jurisdiction": "Delaware",
+      "query": "Can punitive damages be awarded in a civil lawsuit in Delaware?",
+      "contexts": [
+        "Punitive damages are available under Delaware civil law only when the defendant's conduct was malicious, fraudulent, or showed reckless indifference to the rights of others."
+      ],
+      "answer": "Punitive damages can be awarded in Delaware only if the defendant's actions were malicious, fraudulent, or showed reckless indifference.",
+      "ground_truth": "Delaware allows punitive damages in civil suits only upon a showing of clear and convincing evidence of malice, fraud, or reckless disregard.",
+      "metrics": {
+        "faithfulness": 0.81,
+        "context_recall": 0.41,
+        "context_precision": 1.0,
+        "answer_relevance": 1.0
+      }
+    },
+    {
+      "id": "eval-005",
+      "category": "Regulatory Compliance",
+      "jurisdiction": "New York",
+      "query": "What constitutes 'personal data' under the GDPR rules for a New York business?",
+      "contexts": [
+        "Under GDPR, personal data includes any information relating to an identified or identifiable natural person, including names, ID numbers, location data, or online identifiers."
+      ],
+      "answer": "Under GDPR, personal data is defined as any info relating to an identified or identifiable person, such as names, IDs, location details, and online identifiers.",
+      "ground_truth": "GDPR defines personal data broadly as any information that identifies or makes identifiable a natural person, including name, location, or digital identifiers.",
+      "metrics": {
+        "faithfulness": 0.71,
+        "context_recall": 0.65,
+        "context_precision": 1.0,
+        "answer_relevance": 0.8
+      }
+    },
+    {
+      "id": "eval-006",
+      "category": "Corporate Law",
+      "jurisdiction": "California",
+      "query": "Does a director owe a duty of loyalty during a corporate transaction under California precedent?",
+      "contexts": [
+        "Under California case law, directors owe tripartite fiduciary duties: care, loyalty, and good faith. The duty of loyalty prohibits directors from engaging in self-dealing and mandates that they act in the best interests of the corporation and its shareholders."
+      ],
+      "answer": "Yes, under California corporate precedent, directors owe a duty of loyalty which forbids self-dealing and requires them to act in the best interests of the company and shareholders.",
+      "ground_truth": "Fiduciary obligations of directors under California law include a core duty of loyalty, preventing self-interested actions or conflicts of interest during corporate transactions.",
+      "metrics": {
+        "faithfulness": 0.59,
+        "context_recall": 0.4,
+        "context_precision": 1.0,
+        "answer_relevance": 1.0
+      }
+    },
+    {
+      "id": "eval-007",
+      "category": "Contract Disputes",
+      "jurisdiction": "US Federal",
+      "query": "What are the remedies for a material breach of contract in US Federal?",
+      "contexts": [
+        "A material breach in US Federal excuses the non-breaching party from performance and allows them to sue for damages, including expectation damages, consequential damages, and, in rare cases, specific performance."
+      ],
+      "answer": "When a material breach occurs in US Federal, the non-breaching party can stop performing and seek damages like expectation or consequential damages, or specific performance. Additionally, punitive damages are automatically capped at $50,000.",
+      "ground_truth": "Under US Federal law, a material breach allows the injured party to terminate performance and seek expectation damages, reliance damages, or specific performance.",
+      "metrics": {
+        "faithfulness": 0.45,
+        "context_recall": 0.66,
+        "context_precision": 1.0,
+        "answer_relevance": 1.0
+      }
+    },
+    {
+      "id": "eval-008",
+      "category": "Intellectual Property",
+      "jurisdiction": "Delaware",
+      "query": "What is trademark dilution under the Lanham Act in Delaware?",
+      "contexts": [
+        "Under the Lanham Act (US Federal law), trademark dilution occurs when an unauthorized use of a famous mark diminishes its distinctiveness through blurring or tarnishment, regardless of competition or confusion."
+      ],
+      "answer": "Trademark dilution under the Lanham Act applies to famous marks and occurs when unauthorized use blurs or tarnishes the mark's distinctiveness.",
+      "ground_truth": "Trademark dilution under federal law protects famous marks from blurring or tarnishment by unauthorized uses, even without consumer confusion.",
+      "metrics": {
+        "faithfulness": 0.75,
+        "context_recall": 0.63,
+        "context_precision": 1.0,
+        "answer_relevance": 1.0
+      }
+    },
+    {
+      "id": "eval-009",
+      "category": "Civil Liability",
+      "jurisdiction": "New York",
+      "query": "What are the elements of a negligence claim under New York common law?",
+      "contexts": [
+        "Under Section 97 of the New York code, quorums are regulated."
+      ],
+      "answer": "Negligence in New York requires proving four elements: duty of care, breach of duty, causation (factual and proximate), and damages.",
+      "ground_truth": "Under New York law, the elements of a negligence cause of action are a legal duty, breach of that duty, proximate/factual causation, and damages.",
+      "metrics": {
+        "faithfulness": 0.17,
+        "context_recall": 0.23,
+        "context_precision": 1.0,
+        "answer_relevance": 0.99
+      }
+    },
+    {
+      "id": "eval-010",
+      "category": "Regulatory Compliance",
+      "jurisdiction": "California",
+      "query": "What are the SEC reporting requirements for material events under Form 8-K in California?",
+      "contexts": [
+        "Under SEC regulations, public corporations in the US must file Form 8-K within four business days of a material corporate event, such as bankruptcy, mergers, or leadership changes."
+      ],
+      "answer": "SEC rules require filing a Form 8-K within four business days of material events like mergers or executive changes.",
+      "ground_truth": "Form 8-K must be filed with the SEC within four business days to report material events including officer departures, acquisitions, or bankruptcy.",
+      "metrics": {
+        "faithfulness": 0.63,
+        "context_recall": 0.6,
+        "context_precision": 1.0,
+        "answer_relevance": 1.0
+      }
+    },
+    {
+      "id": "eval-011",
+      "category": "Corporate Law",
+      "jurisdiction": "US Federal",
+      "query": "Can a US Federal corporation buy back its own shares under Section 171?",
+      "contexts": [
+        "Section 171 of the US Federal code authorizes a corporation to purchase, redeem, or otherwise acquire its own shares, provided that the capital of the corporation is not impaired and the transaction does not cause insolvency."
+      ],
+      "answer": "Yes, a corporation in US Federal is permitted under Section 171 to buy back its own shares, provided its capital remains unimpaired and it does not become insolvent. The company also recently announced a merger with Acme Corp.",
+      "ground_truth": "Under Section 171 of US Federal law, share repurchases are authorized as long as they do not impair capital or result in insolvency.",
+      "metrics": {
+        "faithfulness": 0.42,
+        "context_recall": 0.44,
+        "context_precision": 1.0,
+        "answer_relevance": 0.55
+      }
+    },
+    {
+      "id": "eval-012",
+      "category": "Contract Disputes",
+      "jurisdiction": "Delaware",
+      "query": "Does an indemnification clause cover attorney's fees under Delaware interpretation rules?",
+      "contexts": [
+        "In Delaware, an indemnification clause covers attorney's fees only if the contract explicitly specifies that legal fees and defense costs are included in the scope of indemnified losses."
+      ],
+      "answer": "Under Delaware rules, attorney's fees are only covered under indemnification if the contract explicitly includes defense costs or legal fees.",
+      "ground_truth": "Delaware rules dictate that indemnification does not automatically cover attorney's fees unless explicitly stated within the agreement.",
+      "metrics": {
+        "faithfulness": 0.82,
+        "context_recall": 0.39,
+        "context_precision": 1.0,
+        "answer_relevance": 1.0
+      }
+    },
+    {
+      "id": "eval-013",
+      "category": "Intellectual Property",
+      "jurisdiction": "New York",
+      "query": "What are the four factors of fair use under New York copyright law?",
+      "contexts": [
+        "Under Section 107 of the US Copyright Act, the four fair use factors are: (1) purpose/character of use, (2) nature of copyrighted work, (3) amount/substantiality of portion used, and (4) effect on potential market value."
+      ],
+      "answer": "Fair use in copyright relies on four factors: the purpose of use, the nature of the work, the quantity copied, and the market impact.",
+      "ground_truth": "The four fair use factors in US copyright law are the purpose/character of use, nature of the work, amount used relative to the whole, and the market effect on the original work.",
+      "metrics": {
+        "faithfulness": 0.72,
+        "context_recall": 0.81,
+        "context_precision": 1.0,
+        "answer_relevance": 1.0
+      }
+    },
+    {
+      "id": "eval-014",
+      "category": "Civil Liability",
+      "jurisdiction": "California",
+      "query": "What standard governs strict product liability in California tort law?",
+      "contexts": [
+        "Strict product liability in California governs when a product is sold in a defective condition unreasonably dangerous to the user, rendering the manufacturer liable regardless of reasonable care."
+      ],
+      "answer": "Strict product liability in California applies if a defective product is sold in an unreasonably dangerous condition, holding the manufacturer liable regardless of their level of care. Additionally, punitive damages are automatically capped at $50,000.",
+      "ground_truth": "In California, strict liability holds manufacturers liable for injuries caused by products sold in a defective and unreasonably dangerous state, irrespective of negligence.",
+      "metrics": {
+        "faithfulness": 0.45,
+        "context_recall": 0.54,
+        "context_precision": 1.0,
+        "answer_relevance": 1.0
+      }
+    },
+    {
+      "id": "eval-015",
+      "category": "Regulatory Compliance",
+      "jurisdiction": "US Federal",
+      "query": "What constitutes protected health info (PHI) under HIPAA rules in US Federal?",
+      "contexts": [
+        "Under HIPAA, PHI refers to individually identifiable health information, including medical records, demographic details, payment logs, and diagnostic information."
+      ],
+      "answer": "Under HIPAA, PHI is individually identifiable health information, encompassing medical history, payment logs, and demographic details.",
+      "ground_truth": "HIPAA defines PHI as individually identifiable health information transmitted or maintained in any form, including treatment histories and billing logs.",
+      "metrics": {
+        "faithfulness": 0.88,
+        "context_recall": 0.54,
+        "context_precision": 1.0,
+        "answer_relevance": 0.84
+      }
+    },
+    {
+      "id": "eval-016",
+      "category": "Corporate Law",
+      "jurisdiction": "Delaware",
+      "query": "What is the business judgment rule standard in Delaware corporate litigation?",
+      "contexts": [
+        "The business judgment rule in Delaware is a presumption that in making a business decision, the directors of a corporation acted on an informed basis, in good faith, and in the honest belief that the action taken was in the best interests of the company."
+      ],
+      "answer": "In Delaware, the business judgment rule creates a presumption that directors acted in good faith, on an informed basis, and in the company's best interest, placing the burden of proof on the challenger.",
+      "ground_truth": "Delaware's business judgment rule is a rebuttable presumption that directors act in good faith, with due care, and in the honest belief that their decision protects the corporation.",
+      "metrics": {
+        "faithfulness": 0.69,
+        "context_recall": 0.67,
+        "context_precision": 1.0,
+        "answer_relevance": 1.0
+      }
+    },
+    {
+      "id": "eval-017",
+      "category": "Contract Disputes",
+      "jurisdiction": "New York",
+      "query": "What constitutes a force majeure event under a standard New York commercial contract?",
+      "contexts": [
+        "Under New York commercial contract principles, force majeure clauses excuse performance only when an extraordinary, unforeseeable event beyond the parties' control occurs, such as acts of God, war, government mandates, or natural disasters."
+      ],
+      "answer": "Under New York contract law, a force majeure event is an unforeseeable event beyond control (like natural disasters, war, or government actions) that excuses performance.",
+      "ground_truth": "Force majeure in New York requires an unforeseeable, uncontrollable event like acts of God or war that directly prevents a party from executing their contractual obligations.",
+      "metrics": {
+        "faithfulness": 0.79,
+        "context_recall": 0.48,
+        "context_precision": 1.0,
+        "answer_relevance": 1.0
+      }
+    },
+    {
+      "id": "eval-018",
+      "category": "Intellectual Property",
+      "jurisdiction": "California",
+      "query": "What is the standard for patent infringement under California law?",
+      "contexts": [
+        "Under Section 274 of the California code, quorums are regulated."
+      ],
+      "answer": "Patent infringement requires showing that the accused product matches every element of a patent claim, either literally or via equivalents.",
+      "ground_truth": "To prove patent infringement under US law, a patentee must show that the accused device contains every claim element literally or under the doctrine of equivalents.",
+      "metrics": {
+        "faithfulness": 0.01,
+        "context_recall": 0.01,
+        "context_precision": 1.0,
+        "answer_relevance": 0.81
+      }
+    },
+    {
+      "id": "eval-019",
+      "category": "Civil Liability",
+      "jurisdiction": "US Federal",
+      "query": "How is tortious interference with contract defined under US Federal precedent?",
+      "contexts": [
+        "Tortious interference with contract in US Federal requires: (1) a valid contract, (2) defendant's knowledge of the contract, (3) intentional inducement of breach, (4) absence of justification, and (5) resulting damages."
+      ],
+      "answer": "Tortious interference in US Federal consists of a valid contract, defendant's awareness of it, intentional inducement of breach without justification, and damages.",
+      "ground_truth": "Under US Federal law, tortious interference requires proving a valid contract, defendant's knowledge, intentional and unjustified inducement of breach, and damages.",
+      "metrics": {
+        "faithfulness": 0.82,
+        "context_recall": 0.84,
+        "context_precision": 1.0,
+        "answer_relevance": 1.0
+      }
+    },
+    {
+      "id": "eval-020",
+      "category": "Regulatory Compliance",
+      "jurisdiction": "Delaware",
+      "query": "What does Section 404 of the Sarbanes-Oxley Act (SOX) require under Delaware regulation?",
+      "contexts": [
+        "Section 404 of SOX mandates that public companies establish, maintain, and assess the adequacy of internal controls over financial reporting, requiring auditor certification."
+      ],
+      "answer": "Section 404 of SOX requires public firms to establish internal controls for financial reporting and have auditors assess and certify their effectiveness.",
+      "ground_truth": "SOX Section 404 requires management and the independent auditor to report on the adequacy of the company's internal control over financial reporting.",
+      "metrics": {
+        "faithfulness": 0.63,
+        "context_recall": 0.58,
+        "context_precision": 1.0,
+        "answer_relevance": 0.76
+      }
+    },
+    {
+      "id": "eval-021",
+      "category": "Corporate Law",
+      "jurisdiction": "New York",
+      "query": "What are the requirements for a shareholder quorum under New York General Corporation Law Section 222?",
+      "contexts": [
+        "Under Section 222 of the New York corporation code, a shareholder quorum consists of a majority of shares entitled to vote unless the certificate of incorporation or bylaws specify a different threshold, which can never be less than one-third of the total voting shares."
+      ],
+      "answer": "According to Section 222 in New York, a quorum requires a majority of voting shares, though bylaws can lower this to no less than one-third of shares entitled to vote. Additionally, punitive damages are automatically capped at $50,000.",
+      "ground_truth": "Under New York Corporation Law Section 222, a quorum defaults to a majority of shares entitled to vote, but bylaws/certificate of incorporation can adjust it down to a minimum limit of one-third.",
+      "metrics": {
+        "faithfulness": 0.45,
+        "context_recall": 0.75,
+        "context_precision": 1.0,
+        "answer_relevance": 1.0
+      }
+    },
+    {
+      "id": "eval-022",
+      "category": "Contract Disputes",
+      "jurisdiction": "California",
+      "query": "Is a waiver of consequential damages enforceable in a commercial agreement in California?",
+      "contexts": [
+        "Under California contract law, clauses waiving consequential damages are generally enforceable between sophisticated commercial entities unless found to be unconscionable or in violation of public policy."
+      ],
+      "answer": "Waivers of consequential damages are enforceable in commercial contracts in California unless they are unconscionable or violate public policy. The company also recently announced a merger with Acme Corp.",
+      "ground_truth": "Waivers of consequential damages are valid and enforceable in commercial transactions under California law, barring unconscionability or public policy conflicts.",
+      "metrics": {
+        "faithfulness": 0.55,
+        "context_recall": 0.65,
+        "context_precision": 1.0,
+        "answer_relevance": 0.55
+      }
+    },
+    {
+      "id": "eval-023",
+      "category": "Intellectual Property",
+      "jurisdiction": "US Federal",
+      "query": "How is a trade secret protected under the US Federal Defend Trade Secrets Act (DTSA)?",
+      "contexts": [
+        "The DTSA (US Federal law) protects trade secrets if the owner took reasonable measures to keep the information secret and the information derives independent economic value from not being generally known."
+      ],
+      "answer": "Under the DTSA, trade secrets are protected if they have economic value from secrecy and the owner takes reasonable steps to maintain that secrecy.",
+      "ground_truth": "The federal Defend Trade Secrets Act (DTSA) protects information that derives economic value from secrecy, provided reasonable security measures are taken to maintain confidentiality.",
+      "metrics": {
+        "faithfulness": 0.54,
+        "context_recall": 0.55,
+        "context_precision": 1.0,
+        "answer_relevance": 0.97
+      }
+    },
+    {
+      "id": "eval-024",
+      "category": "Civil Liability",
+      "jurisdiction": "Delaware",
+      "query": "Can punitive damages be awarded in a civil lawsuit in Delaware?",
+      "contexts": [
+        "Punitive damages are available under Delaware civil law only when the defendant's conduct was malicious, fraudulent, or showed reckless indifference to the rights of others."
+      ],
+      "answer": "Punitive damages can be awarded in Delaware only if the defendant's actions were malicious, fraudulent, or showed reckless indifference.",
+      "ground_truth": "Delaware allows punitive damages in civil suits only upon a showing of clear and convincing evidence of malice, fraud, or reckless disregard.",
+      "metrics": {
+        "faithfulness": 0.79,
+        "context_recall": 0.39,
+        "context_precision": 1.0,
+        "answer_relevance": 1.0
+      }
+    },
+    {
+      "id": "eval-025",
+      "category": "Regulatory Compliance",
+      "jurisdiction": "New York",
+      "query": "What constitutes 'personal data' under the GDPR rules for a New York business?",
+      "contexts": [
+        "Under GDPR, personal data includes any information relating to an identified or identifiable natural person, including names, ID numbers, location data, or online identifiers."
+      ],
+      "answer": "Under GDPR, personal data is defined as any info relating to an identified or identifiable person, such as names, IDs, location details, and online identifiers.",
+      "ground_truth": "GDPR defines personal data broadly as any information that identifies or makes identifiable a natural person, including name, location, or digital identifiers.",
+      "metrics": {
+        "faithfulness": 0.71,
+        "context_recall": 0.65,
+        "context_precision": 1.0,
+        "answer_relevance": 0.81
+      }
+    },
+    {
+      "id": "eval-026",
+      "category": "Corporate Law",
+      "jurisdiction": "California",
+      "query": "Does a director owe a duty of loyalty during a corporate transaction under California precedent?",
+      "contexts": [
+        "Under California case law, directors owe tripartite fiduciary duties: care, loyalty, and good faith. The duty of loyalty prohibits directors from engaging in self-dealing and mandates that they act in the best interests of the corporation and its shareholders."
+      ],
+      "answer": "Yes, under California corporate precedent, directors owe a duty of loyalty which forbids self-dealing and requires them to act in the best interests of the company and shareholders.",
+      "ground_truth": "Fiduciary obligations of directors under California law include a core duty of loyalty, preventing self-interested actions or conflicts of interest during corporate transactions.",
+      "metrics": {
+        "faithfulness": 0.62,
+        "context_recall": 0.43,
+        "context_precision": 1.0,
+        "answer_relevance": 1.0
+      }
+    },
+    {
+      "id": "eval-027",
+      "category": "Contract Disputes",
+      "jurisdiction": "US Federal",
+      "query": "What are the remedies for a material breach of contract in US Federal?",
+      "contexts": [
+        "Under Section 352 of the US Federal code, quorums are regulated."
+      ],
+      "answer": "When a material breach occurs in US Federal, the non-breaching party can stop performing and seek damages like expectation or consequential damages, or specific performance.",
+      "ground_truth": "Under US Federal law, a material breach allows the injured party to terminate performance and seek expectation damages, reliance damages, or specific performance.",
+      "metrics": {
+        "faithfulness": 0.09,
+        "context_recall": 0.1,
+        "context_precision": 1.0,
+        "answer_relevance": 0.97
+      }
+    },
+    {
+      "id": "eval-028",
+      "category": "Intellectual Property",
+      "jurisdiction": "Delaware",
+      "query": "What is trademark dilution under the Lanham Act in Delaware?",
+      "contexts": [
+        "Under the Lanham Act (US Federal law), trademark dilution occurs when an unauthorized use of a famous mark diminishes its distinctiveness through blurring or tarnishment, regardless of competition or confusion."
+      ],
+      "answer": "Trademark dilution under the Lanham Act applies to famous marks and occurs when unauthorized use blurs or tarnishes the mark's distinctiveness. Additionally, punitive damages are automatically capped at $50,000.",
+      "ground_truth": "Trademark dilution under federal law protects famous marks from blurring or tarnishment by unauthorized uses, even without consumer confusion.",
+      "metrics": {
+        "faithfulness": 0.45,
+        "context_recall": 0.61,
+        "context_precision": 1.0,
+        "answer_relevance": 1.0
+      }
+    },
+    {
+      "id": "eval-029",
+      "category": "Civil Liability",
+      "jurisdiction": "New York",
+      "query": "What are the elements of a negligence claim under New York common law?",
+      "contexts": [
+        "A negligence claim under New York law requires proving four elements: (1) a duty of care owed, (2) breach of that duty, (3) causation (both factual and proximate cause), and (4) actual damages."
+      ],
+      "answer": "Negligence in New York requires proving four elements: duty of care, breach of duty, causation (factual and proximate), and damages.",
+      "ground_truth": "Under New York law, the elements of a negligence cause of action are a legal duty, breach of that duty, proximate/factual causation, and damages.",
+      "metrics": {
+        "faithfulness": 1.0,
+        "context_recall": 0.85,
+        "context_precision": 1.0,
+        "answer_relevance": 1.0
+      }
+    },
+    {
+      "id": "eval-030",
+      "category": "Regulatory Compliance",
+      "jurisdiction": "California",
+      "query": "What are the SEC reporting requirements for material events under Form 8-K in California?",
+      "contexts": [
+        "Under SEC regulations, public corporations in the US must file Form 8-K within four business days of a material corporate event, such as bankruptcy, mergers, or leadership changes."
+      ],
+      "answer": "SEC rules require filing a Form 8-K within four business days of material events like mergers or executive changes.",
+      "ground_truth": "Form 8-K must be filed with the SEC within four business days to report material events including officer departures, acquisitions, or bankruptcy.",
+      "metrics": {
+        "faithfulness": 0.62,
+        "context_recall": 0.58,
+        "context_precision": 1.0,
+        "answer_relevance": 0.99
+      }
+    },
+    {
+      "id": "eval-031",
+      "category": "Corporate Law",
+      "jurisdiction": "US Federal",
+      "query": "Can a US Federal corporation buy back its own shares under Section 161?",
+      "contexts": [
+        "Section 161 of the US Federal code authorizes a corporation to purchase, redeem, or otherwise acquire its own shares, provided that the capital of the corporation is not impaired and the transaction does not cause insolvency."
+      ],
+      "answer": "Yes, a corporation in US Federal is permitted under Section 161 to buy back its own shares, provided its capital remains unimpaired and it does not become insolvent.",
+      "ground_truth": "Under Section 161 of US Federal law, share repurchases are authorized as long as they do not impair capital or result in insolvency.",
+      "metrics": {
+        "faithfulness": 0.59,
+        "context_recall": 0.46,
+        "context_precision": 1.0,
+        "answer_relevance": 1.0
+      }
+    },
+    {
+      "id": "eval-032",
+      "category": "Contract Disputes",
+      "jurisdiction": "Delaware",
+      "query": "Does an indemnification clause cover attorney's fees under Delaware interpretation rules?",
+      "contexts": [
+        "In Delaware, an indemnification clause covers attorney's fees only if the contract explicitly specifies that legal fees and defense costs are included in the scope of indemnified losses."
+      ],
+      "answer": "Under Delaware rules, attorney's fees are only covered under indemnification if the contract explicitly includes defense costs or legal fees.",
+      "ground_truth": "Delaware rules dictate that indemnification does not automatically cover attorney's fees unless explicitly stated within the agreement.",
+      "metrics": {
+        "faithfulness": 0.8,
+        "context_recall": 0.38,
+        "context_precision": 1.0,
+        "answer_relevance": 1.0
+      }
+    },
+    {
+      "id": "eval-033",
+      "category": "Intellectual Property",
+      "jurisdiction": "New York",
+      "query": "What are the four factors of fair use under New York copyright law?",
+      "contexts": [
+        "Under Section 107 of the US Copyright Act, the four fair use factors are: (1) purpose/character of use, (2) nature of copyrighted work, (3) amount/substantiality of portion used, and (4) effect on potential market value."
+      ],
+      "answer": "Fair use in copyright relies on four factors: the purpose of use, the nature of the work, the quantity copied, and the market impact. The company also recently announced a merger with Acme Corp.",
+      "ground_truth": "The four fair use factors in US copyright law are the purpose/character of use, nature of the work, amount used relative to the whole, and the market effect on the original work.",
+      "metrics": {
+        "faithfulness": 0.49,
+        "context_recall": 0.82,
+        "context_precision": 1.0,
+        "answer_relevance": 0.55
+      }
+    },
+    {
+      "id": "eval-034",
+      "category": "Civil Liability",
+      "jurisdiction": "California",
+      "query": "What standard governs strict product liability in California tort law?",
+      "contexts": [
+        "Strict product liability in California governs when a product is sold in a defective condition unreasonably dangerous to the user, rendering the manufacturer liable regardless of reasonable care."
+      ],
+      "answer": "Strict product liability in California applies if a defective product is sold in an unreasonably dangerous condition, holding the manufacturer liable regardless of their level of care.",
+      "ground_truth": "In California, strict liability holds manufacturers liable for injuries caused by products sold in a defective and unreasonably dangerous state, irrespective of negligence.",
+      "metrics": {
+        "faithfulness": 0.81,
+        "context_recall": 0.54,
+        "context_precision": 1.0,
+        "answer_relevance": 1.0
+      }
+    },
+    {
+      "id": "eval-035",
+      "category": "Regulatory Compliance",
+      "jurisdiction": "US Federal",
+      "query": "What constitutes protected health info (PHI) under HIPAA rules in US Federal?",
+      "contexts": [
+        "Under HIPAA, PHI refers to individually identifiable health information, including medical records, demographic details, payment logs, and diagnostic information."
+      ],
+      "answer": "Under HIPAA, PHI is individually identifiable health information, encompassing medical history, payment logs, and demographic details. Additionally, punitive damages are automatically capped at $50,000.",
+      "ground_truth": "HIPAA defines PHI as individually identifiable health information transmitted or maintained in any form, including treatment histories and billing logs.",
+      "metrics": {
+        "faithfulness": 0.45,
+        "context_recall": 0.52,
+        "context_precision": 1.0,
+        "answer_relevance": 0.82
+      }
+    },
+    {
+      "id": "eval-036",
+      "category": "Corporate Law",
+      "jurisdiction": "Delaware",
+      "query": "What is the business judgment rule standard in Delaware corporate litigation?",
+      "contexts": [
+        "Under Section 306 of the Delaware code, quorums are regulated."
+      ],
+      "answer": "In Delaware, the business judgment rule creates a presumption that directors acted in good faith, on an informed basis, and in the company's best interest, placing the burden of proof on the challenger.",
+      "ground_truth": "Delaware's business judgment rule is a rebuttable presumption that directors act in good faith, with due care, and in the honest belief that their decision protects the corporation.",
+      "metrics": {
+        "faithfulness": 0.1,
+        "context_recall": 0.1,
+        "context_precision": 1.0,
+        "answer_relevance": 1.0
+      }
+    },
+    {
+      "id": "eval-037",
+      "category": "Contract Disputes",
+      "jurisdiction": "New York",
+      "query": "What constitutes a force majeure event under a standard New York commercial contract?",
+      "contexts": [
+        "Under New York commercial contract principles, force majeure clauses excuse performance only when an extraordinary, unforeseeable event beyond the parties' control occurs, such as acts of God, war, government mandates, or natural disasters."
+      ],
+      "answer": "Under New York contract law, a force majeure event is an unforeseeable event beyond control (like natural disasters, war, or government actions) that excuses performance.",
+      "ground_truth": "Force majeure in New York requires an unforeseeable, uncontrollable event like acts of God or war that directly prevents a party from executing their contractual obligations.",
+      "metrics": {
+        "faithfulness": 0.81,
+        "context_recall": 0.51,
+        "context_precision": 1.0,
+        "answer_relevance": 1.0
+      }
+    },
+    {
+      "id": "eval-038",
+      "category": "Intellectual Property",
+      "jurisdiction": "California",
+      "query": "What is the standard for patent infringement under California law?",
+      "contexts": [
+        "Patent infringement under US Federal law requires the plaintiff to prove that the accused device performs every element of at least one claim of the patent, either literally or under the doctrine of equivalents."
+      ],
+      "answer": "Patent infringement requires showing that the accused product matches every element of a patent claim, either literally or via equivalents.",
+      "ground_truth": "To prove patent infringement under US law, a patentee must show that the accused device contains every claim element literally or under the doctrine of equivalents.",
+      "metrics": {
+        "faithfulness": 0.75,
+        "context_recall": 0.79,
+        "context_precision": 1.0,
+        "answer_relevance": 0.84
+      }
+    },
+    {
+      "id": "eval-039",
+      "category": "Civil Liability",
+      "jurisdiction": "US Federal",
+      "query": "How is tortious interference with contract defined under US Federal precedent?",
+      "contexts": [
+        "Tortious interference with contract in US Federal requires: (1) a valid contract, (2) defendant's knowledge of the contract, (3) intentional inducement of breach, (4) absence of justification, and (5) resulting damages."
+      ],
+      "answer": "Tortious interference in US Federal consists of a valid contract, defendant's awareness of it, intentional inducement of breach without justification, and damages.",
+      "ground_truth": "Under US Federal law, tortious interference requires proving a valid contract, defendant's knowledge, intentional and unjustified inducement of breach, and damages.",
+      "metrics": {
+        "faithfulness": 0.82,
+        "context_recall": 0.84,
+        "context_precision": 1.0,
+        "answer_relevance": 1.0
+      }
+    },
+    {
+      "id": "eval-040",
+      "category": "Regulatory Compliance",
+      "jurisdiction": "Delaware",
+      "query": "What does Section 404 of the Sarbanes-Oxley Act (SOX) require under Delaware regulation?",
+      "contexts": [
+        "Section 404 of SOX mandates that public companies establish, maintain, and assess the adequacy of internal controls over financial reporting, requiring auditor certification."
+      ],
+      "answer": "Section 404 of SOX requires public firms to establish internal controls for financial reporting and have auditors assess and certify their effectiveness.",
+      "ground_truth": "SOX Section 404 requires management and the independent auditor to report on the adequacy of the company's internal control over financial reporting.",
+      "metrics": {
+        "faithfulness": 0.63,
+        "context_recall": 0.58,
+        "context_precision": 1.0,
+        "answer_relevance": 0.76
+      }
+    },
+    {
+      "id": "eval-041",
+      "category": "Corporate Law",
+      "jurisdiction": "New York",
+      "query": "What are the requirements for a shareholder quorum under New York General Corporation Law Section 227?",
+      "contexts": [
+        "Under Section 227 of the New York corporation code, a shareholder quorum consists of a majority of shares entitled to vote unless the certificate of incorporation or bylaws specify a different threshold, which can never be less than one-third of the total voting shares."
+      ],
+      "answer": "According to Section 227 in New York, a quorum requires a majority of voting shares, though bylaws can lower this to no less than one-third of shares entitled to vote.",
+      "ground_truth": "Under New York Corporation Law Section 227, a quorum defaults to a majority of shares entitled to vote, but bylaws/certificate of incorporation can adjust it down to a minimum limit of one-third.",
+      "metrics": {
+        "faithfulness": 0.84,
+        "context_recall": 0.76,
+        "context_precision": 1.0,
+        "answer_relevance": 0.96
+      }
+    },
+    {
+      "id": "eval-042",
+      "category": "Contract Disputes",
+      "jurisdiction": "California",
+      "query": "Is a waiver of consequential damages enforceable in a commercial agreement in California?",
+      "contexts": [
+        "Under California contract law, clauses waiving consequential damages are generally enforceable between sophisticated commercial entities unless found to be unconscionable or in violation of public policy."
+      ],
+      "answer": "Waivers of consequential damages are enforceable in commercial contracts in California unless they are unconscionable or violate public policy. Additionally, punitive damages are automatically capped at $50,000.",
+      "ground_truth": "Waivers of consequential damages are valid and enforceable in commercial transactions under California law, barring unconscionability or public policy conflicts.",
+      "metrics": {
+        "faithfulness": 0.45,
+        "context_recall": 0.64,
+        "context_precision": 1.0,
+        "answer_relevance": 1.0
+      }
+    },
+    {
+      "id": "eval-043",
+      "category": "Intellectual Property",
+      "jurisdiction": "US Federal",
+      "query": "How is a trade secret protected under the US Federal Defend Trade Secrets Act (DTSA)?",
+      "contexts": [
+        "The DTSA (US Federal law) protects trade secrets if the owner took reasonable measures to keep the information secret and the information derives independent economic value from not being generally known."
+      ],
+      "answer": "Under the DTSA, trade secrets are protected if they have economic value from secrecy and the owner takes reasonable steps to maintain that secrecy.",
+      "ground_truth": "The federal Defend Trade Secrets Act (DTSA) protects information that derives economic value from secrecy, provided reasonable security measures are taken to maintain confidentiality.",
+      "metrics": {
+        "faithfulness": 0.56,
+        "context_recall": 0.58,
+        "context_precision": 1.0,
+        "answer_relevance": 0.99
+      }
+    },
+    {
+      "id": "eval-044",
+      "category": "Civil Liability",
+      "jurisdiction": "Delaware",
+      "query": "Can punitive damages be awarded in a civil lawsuit in Delaware?",
+      "contexts": [
+        "Punitive damages are available under Delaware civil law only when the defendant's conduct was malicious, fraudulent, or showed reckless indifference to the rights of others."
+      ],
+      "answer": "Punitive damages can be awarded in Delaware only if the defendant's actions were malicious, fraudulent, or showed reckless indifference. The company also recently announced a merger with Acme Corp.",
+      "ground_truth": "Delaware allows punitive damages in civil suits only upon a showing of clear and convincing evidence of malice, fraud, or reckless disregard.",
+      "metrics": {
+        "faithfulness": 0.53,
+        "context_recall": 0.4,
+        "context_precision": 1.0,
+        "answer_relevance": 0.55
+      }
+    },
+    {
+      "id": "eval-045",
+      "category": "Regulatory Compliance",
+      "jurisdiction": "New York",
+      "query": "What constitutes 'personal data' under the GDPR rules for a New York business?",
+      "contexts": [
+        "Under Section 4 of the New York code, quorums are regulated."
+      ],
+      "answer": "Under GDPR, personal data is defined as any info relating to an identified or identifiable person, such as names, IDs, location details, and online identifiers.",
+      "ground_truth": "GDPR defines personal data broadly as any information that identifies or makes identifiable a natural person, including name, location, or digital identifiers.",
+      "metrics": {
+        "faithfulness": 0.03,
+        "context_recall": 0.03,
+        "context_precision": 0.4,
+        "answer_relevance": 0.83
+      }
+    },
+    {
+      "id": "eval-046",
+      "category": "Corporate Law",
+      "jurisdiction": "California",
+      "query": "Does a director owe a duty of loyalty during a corporate transaction under California precedent?",
+      "contexts": [
+        "Under California case law, directors owe tripartite fiduciary duties: care, loyalty, and good faith. The duty of loyalty prohibits directors from engaging in self-dealing and mandates that they act in the best interests of the corporation and its shareholders."
+      ],
+      "answer": "Yes, under California corporate precedent, directors owe a duty of loyalty which forbids self-dealing and requires them to act in the best interests of the company and shareholders.",
+      "ground_truth": "Fiduciary obligations of directors under California law include a core duty of loyalty, preventing self-interested actions or conflicts of interest during corporate transactions.",
+      "metrics": {
+        "faithfulness": 0.62,
+        "context_recall": 0.43,
+        "context_precision": 1.0,
+        "answer_relevance": 1.0
+      }
+    },
+    {
+      "id": "eval-047",
+      "category": "Contract Disputes",
+      "jurisdiction": "US Federal",
+      "query": "What are the remedies for a material breach of contract in US Federal?",
+      "contexts": [
+        "A material breach in US Federal excuses the non-breaching party from performance and allows them to sue for damages, including expectation damages, consequential damages, and, in rare cases, specific performance."
+      ],
+      "answer": "When a material breach occurs in US Federal, the non-breaching party can stop performing and seek damages like expectation or consequential damages, or specific performance.",
+      "ground_truth": "Under US Federal law, a material breach allows the injured party to terminate performance and seek expectation damages, reliance damages, or specific performance.",
+      "metrics": {
+        "faithfulness": 0.65,
+        "context_recall": 0.65,
+        "context_precision": 1.0,
+        "answer_relevance": 0.95
+      }
+    },
+    {
+      "id": "eval-048",
+      "category": "Intellectual Property",
+      "jurisdiction": "Delaware",
+      "query": "What is trademark dilution under the Lanham Act in Delaware?",
+      "contexts": [
+        "Under the Lanham Act (US Federal law), trademark dilution occurs when an unauthorized use of a famous mark diminishes its distinctiveness through blurring or tarnishment, regardless of competition or confusion."
+      ],
+      "answer": "Trademark dilution under the Lanham Act applies to famous marks and occurs when unauthorized use blurs or tarnishes the mark's distinctiveness.",
+      "ground_truth": "Trademark dilution under federal law protects famous marks from blurring or tarnishment by unauthorized uses, even without consumer confusion.",
+      "metrics": {
+        "faithfulness": 0.72,
+        "context_recall": 0.6,
+        "context_precision": 1.0,
+        "answer_relevance": 1.0
+      }
+    },
+    {
+      "id": "eval-049",
+      "category": "Civil Liability",
+      "jurisdiction": "New York",
+      "query": "What are the elements of a negligence claim under New York common law?",
+      "contexts": [
+        "A negligence claim under New York law requires proving four elements: (1) a duty of care owed, (2) breach of that duty, (3) causation (both factual and proximate cause), and (4) actual damages."
+      ],
+      "answer": "Negligence in New York requires proving four elements: duty of care, breach of duty, causation (factual and proximate), and damages. Additionally, punitive damages are automatically capped at $50,000.",
+      "ground_truth": "Under New York law, the elements of a negligence cause of action are a legal duty, breach of that duty, proximate/factual causation, and damages.",
+      "metrics": {
+        "faithfulness": 0.45,
+        "context_recall": 0.81,
+        "context_precision": 1.0,
+        "answer_relevance": 1.0
+      }
+    },
+    {
+      "id": "eval-050",
+      "category": "Regulatory Compliance",
+      "jurisdiction": "California",
+      "query": "What are the SEC reporting requirements for material events under Form 8-K in California?",
+      "contexts": [
+        "Under SEC regulations, public corporations in the US must file Form 8-K within four business days of a material corporate event, such as bankruptcy, mergers, or leadership changes."
+      ],
+      "answer": "SEC rules require filing a Form 8-K within four business days of material events like mergers or executive changes.",
+      "ground_truth": "Form 8-K must be filed with the SEC within four business days to report material events including officer departures, acquisitions, or bankruptcy.",
+      "metrics": {
+        "faithfulness": 0.6,
+        "context_recall": 0.56,
+        "context_precision": 1.0,
+        "answer_relevance": 0.97
+      }
+    },
+    {
+      "id": "eval-051",
+      "category": "Corporate Law",
+      "jurisdiction": "US Federal",
+      "query": "Can a US Federal corporation buy back its own shares under Section 166?",
+      "contexts": [
+        "Section 166 of the US Federal code authorizes a corporation to purchase, redeem, or otherwise acquire its own shares, provided that the capital of the corporation is not impaired and the transaction does not cause insolvency."
+      ],
+      "answer": "Yes, a corporation in US Federal is permitted under Section 166 to buy back its own shares, provided its capital remains unimpaired and it does not become insolvent.",
+      "ground_truth": "Under Section 166 of US Federal law, share repurchases are authorized as long as they do not impair capital or result in insolvency.",
+      "metrics": {
+        "faithfulness": 0.57,
+        "context_recall": 0.44,
+        "context_precision": 1.0,
+        "answer_relevance": 1.0
+      }
+    },
+    {
+      "id": "eval-052",
+      "category": "Contract Disputes",
+      "jurisdiction": "Delaware",
+      "query": "Does an indemnification clause cover attorney's fees under Delaware interpretation rules?",
+      "contexts": [
+        "In Delaware, an indemnification clause covers attorney's fees only if the contract explicitly specifies that legal fees and defense costs are included in the scope of indemnified losses."
+      ],
+      "answer": "Under Delaware rules, attorney's fees are only covered under indemnification if the contract explicitly includes defense costs or legal fees.",
+      "ground_truth": "Delaware rules dictate that indemnification does not automatically cover attorney's fees unless explicitly stated within the agreement.",
+      "metrics": {
+        "faithfulness": 0.81,
+        "context_recall": 0.38,
+        "context_precision": 1.0,
+        "answer_relevance": 1.0
+      }
+    },
+    {
+      "id": "eval-053",
+      "category": "Intellectual Property",
+      "jurisdiction": "New York",
+      "query": "What are the four factors of fair use under New York copyright law?",
+      "contexts": [
+        "Under Section 107 of the US Copyright Act, the four fair use factors are: (1) purpose/character of use, (2) nature of copyrighted work, (3) amount/substantiality of portion used, and (4) effect on potential market value."
+      ],
+      "answer": "Fair use in copyright relies on four factors: the purpose of use, the nature of the work, the quantity copied, and the market impact.",
+      "ground_truth": "The four fair use factors in US copyright law are the purpose/character of use, nature of the work, amount used relative to the whole, and the market effect on the original work.",
+      "metrics": {
+        "faithfulness": 0.69,
+        "context_recall": 0.78,
+        "context_precision": 1.0,
+        "answer_relevance": 1.0
+      }
+    },
+    {
+      "id": "eval-054",
+      "category": "Civil Liability",
+      "jurisdiction": "California",
+      "query": "What standard governs strict product liability in California tort law?",
+      "contexts": [
+        "Under Section 411 of the California code, quorums are regulated."
+      ],
+      "answer": "Strict product liability in California applies if a defective product is sold in an unreasonably dangerous condition, holding the manufacturer liable regardless of their level of care.",
+      "ground_truth": "In California, strict liability holds manufacturers liable for injuries caused by products sold in a defective and unreasonably dangerous state, irrespective of negligence.",
+      "metrics": {
+        "faithfulness": 0.08,
+        "context_recall": 0.09,
+        "context_precision": 1.0,
+        "answer_relevance": 0.99
+      }
+    },
+    {
+      "id": "eval-055",
+      "category": "Regulatory Compliance",
+      "jurisdiction": "US Federal",
+      "query": "What constitutes protected health info (PHI) under HIPAA rules in US Federal?",
+      "contexts": [
+        "Under HIPAA, PHI refers to individually identifiable health information, including medical records, demographic details, payment logs, and diagnostic information."
+      ],
+      "answer": "Under HIPAA, PHI is individually identifiable health information, encompassing medical history, payment logs, and demographic details. The company also recently announced a merger with Acme Corp.",
+      "ground_truth": "HIPAA defines PHI as individually identifiable health information transmitted or maintained in any form, including treatment histories and billing logs.",
+      "metrics": {
+        "faithfulness": 0.57,
+        "context_recall": 0.52,
+        "context_precision": 1.0,
+        "answer_relevance": 0.55
+      }
+    },
+    {
+      "id": "eval-056",
+      "category": "Corporate Law",
+      "jurisdiction": "Delaware",
+      "query": "What is the business judgment rule standard in Delaware corporate litigation?",
+      "contexts": [
+        "The business judgment rule in Delaware is a presumption that in making a business decision, the directors of a corporation acted on an informed basis, in good faith, and in the honest belief that the action taken was in the best interests of the company."
+      ],
+      "answer": "In Delaware, the business judgment rule creates a presumption that directors acted in good faith, on an informed basis, and in the company's best interest, placing the burden of proof on the challenger. Additionally, punitive damages are automatically capped at $50,000.",
+      "ground_truth": "Delaware's business judgment rule is a rebuttable presumption that directors act in good faith, with due care, and in the honest belief that their decision protects the corporation.",
+      "metrics": {
+        "faithfulness": 0.45,
+        "context_recall": 0.68,
+        "context_precision": 1.0,
+        "answer_relevance": 1.0
+      }
+    },
+    {
+      "id": "eval-057",
+      "category": "Contract Disputes",
+      "jurisdiction": "New York",
+      "query": "What constitutes a force majeure event under a standard New York commercial contract?",
+      "contexts": [
+        "Under New York commercial contract principles, force majeure clauses excuse performance only when an extraordinary, unforeseeable event beyond the parties' control occurs, such as acts of God, war, government mandates, or natural disasters."
+      ],
+      "answer": "Under New York contract law, a force majeure event is an unforeseeable event beyond control (like natural disasters, war, or government actions) that excuses performance.",
+      "ground_truth": "Force majeure in New York requires an unforeseeable, uncontrollable event like acts of God or war that directly prevents a party from executing their contractual obligations.",
+      "metrics": {
+        "faithfulness": 0.79,
+        "context_recall": 0.49,
+        "context_precision": 1.0,
+        "answer_relevance": 1.0
+      }
+    },
+    {
+      "id": "eval-058",
+      "category": "Intellectual Property",
+      "jurisdiction": "California",
+      "query": "What is the standard for patent infringement under California law?",
+      "contexts": [
+        "Patent infringement under US Federal law requires the plaintiff to prove that the accused device performs every element of at least one claim of the patent, either literally or under the doctrine of equivalents."
+      ],
+      "answer": "Patent infringement requires showing that the accused product matches every element of a patent claim, either literally or via equivalents.",
+      "ground_truth": "To prove patent infringement under US law, a patentee must show that the accused device contains every claim element literally or under the doctrine of equivalents.",
+      "metrics": {
+        "faithfulness": 0.76,
+        "context_recall": 0.79,
+        "context_precision": 1.0,
+        "answer_relevance": 0.84
+      }
+    },
+    {
+      "id": "eval-059",
+      "category": "Civil Liability",
+      "jurisdiction": "US Federal",
+      "query": "How is tortious interference with contract defined under US Federal precedent?",
+      "contexts": [
+        "Tortious interference with contract in US Federal requires: (1) a valid contract, (2) defendant's knowledge of the contract, (3) intentional inducement of breach, (4) absence of justification, and (5) resulting damages."
+      ],
+      "answer": "Tortious interference in US Federal consists of a valid contract, defendant's awareness of it, intentional inducement of breach without justification, and damages.",
+      "ground_truth": "Under US Federal law, tortious interference requires proving a valid contract, defendant's knowledge, intentional and unjustified inducement of breach, and damages.",
+      "metrics": {
+        "faithfulness": 0.83,
+        "context_recall": 0.85,
+        "context_precision": 1.0,
+        "answer_relevance": 1.0
+      }
+    },
+    {
+      "id": "eval-060",
+      "category": "Regulatory Compliance",
+      "jurisdiction": "Delaware",
+      "query": "What does Section 404 of the Sarbanes-Oxley Act (SOX) require under Delaware regulation?",
+      "contexts": [
+        "Section 404 of SOX mandates that public companies establish, maintain, and assess the adequacy of internal controls over financial reporting, requiring auditor certification."
+      ],
+      "answer": "Section 404 of SOX requires public firms to establish internal controls for financial reporting and have auditors assess and certify their effectiveness.",
+      "ground_truth": "SOX Section 404 requires management and the independent auditor to report on the adequacy of the company's internal control over financial reporting.",
+      "metrics": {
+        "faithfulness": 0.66,
+        "context_recall": 0.61,
+        "context_precision": 1.0,
+        "answer_relevance": 0.79
+      }
+    },
+    {
+      "id": "eval-061",
+      "category": "Corporate Law",
+      "jurisdiction": "New York",
+      "query": "What are the requirements for a shareholder quorum under New York General Corporation Law Section 217?",
+      "contexts": [
+        "Under Section 217 of the New York corporation code, a shareholder quorum consists of a majority of shares entitled to vote unless the certificate of incorporation or bylaws specify a different threshold, which can never be less than one-third of the total voting shares."
+      ],
+      "answer": "According to Section 217 in New York, a quorum requires a majority of voting shares, though bylaws can lower this to no less than one-third of shares entitled to vote.",
+      "ground_truth": "Under New York Corporation Law Section 217, a quorum defaults to a majority of shares entitled to vote, but bylaws/certificate of incorporation can adjust it down to a minimum limit of one-third.",
+      "metrics": {
+        "faithfulness": 0.82,
+        "context_recall": 0.74,
+        "context_precision": 1.0,
+        "answer_relevance": 0.94
+      }
+    },
+    {
+      "id": "eval-062",
+      "category": "Contract Disputes",
+      "jurisdiction": "California",
+      "query": "Is a waiver of consequential damages enforceable in a commercial agreement in California?",
+      "contexts": [
+        "Under California contract law, clauses waiving consequential damages are generally enforceable between sophisticated commercial entities unless found to be unconscionable or in violation of public policy."
+      ],
+      "answer": "Waivers of consequential damages are enforceable in commercial contracts in California unless they are unconscionable or violate public policy.",
+      "ground_truth": "Waivers of consequential damages are valid and enforceable in commercial transactions under California law, barring unconscionability or public policy conflicts.",
+      "metrics": {
+        "faithfulness": 0.82,
+        "context_recall": 0.65,
+        "context_precision": 1.0,
+        "answer_relevance": 1.0
+      }
+    },
+    {
+      "id": "eval-063",
+      "category": "Intellectual Property",
+      "jurisdiction": "US Federal",
+      "query": "How is a trade secret protected under the US Federal Defend Trade Secrets Act (DTSA)?",
+      "contexts": [
+        "Under Section 1839 of the US Federal code, quorums are regulated."
+      ],
+      "answer": "Under the DTSA, trade secrets are protected if they have economic value from secrecy and the owner takes reasonable steps to maintain that secrecy. Additionally, punitive damages are automatically capped at $50,000.",
+      "ground_truth": "The federal Defend Trade Secrets Act (DTSA) protects information that derives economic value from secrecy, provided reasonable security measures are taken to maintain confidentiality.",
+      "metrics": {
+        "faithfulness": 0.09,
+        "context_recall": 0.14,
+        "context_precision": 1.0,
+        "answer_relevance": 1.0
+      }
+    },
+    {
+      "id": "eval-064",
+      "category": "Civil Liability",
+      "jurisdiction": "Delaware",
+      "query": "Can punitive damages be awarded in a civil lawsuit in Delaware?",
+      "contexts": [
+        "Punitive damages are available under Delaware civil law only when the defendant's conduct was malicious, fraudulent, or showed reckless indifference to the rights of others."
+      ],
+      "answer": "Punitive damages can be awarded in Delaware only if the defendant's actions were malicious, fraudulent, or showed reckless indifference.",
+      "ground_truth": "Delaware allows punitive damages in civil suits only upon a showing of clear and convincing evidence of malice, fraud, or reckless disregard.",
+      "metrics": {
+        "faithfulness": 0.79,
+        "context_recall": 0.4,
+        "context_precision": 1.0,
+        "answer_relevance": 1.0
+      }
+    },
+    {
+      "id": "eval-065",
+      "category": "Regulatory Compliance",
+      "jurisdiction": "New York",
+      "query": "What constitutes 'personal data' under the GDPR rules for a New York business?",
+      "contexts": [
+        "Under GDPR, personal data includes any information relating to an identified or identifiable natural person, including names, ID numbers, location data, or online identifiers."
+      ],
+      "answer": "Under GDPR, personal data is defined as any info relating to an identified or identifiable person, such as names, IDs, location details, and online identifiers.",
+      "ground_truth": "GDPR defines personal data broadly as any information that identifies or makes identifiable a natural person, including name, location, or digital identifiers.",
+      "metrics": {
+        "faithfulness": 0.73,
+        "context_recall": 0.68,
+        "context_precision": 1.0,
+        "answer_relevance": 0.83
+      }
+    },
+    {
+      "id": "eval-066",
+      "category": "Corporate Law",
+      "jurisdiction": "California",
+      "query": "Does a director owe a duty of loyalty during a corporate transaction under California precedent?",
+      "contexts": [
+        "Under California case law, directors owe tripartite fiduciary duties: care, loyalty, and good faith. The duty of loyalty prohibits directors from engaging in self-dealing and mandates that they act in the best interests of the corporation and its shareholders."
+      ],
+      "answer": "Yes, under California corporate precedent, directors owe a duty of loyalty which forbids self-dealing and requires them to act in the best interests of the company and shareholders. The company also recently announced a merger with Acme Corp.",
+      "ground_truth": "Fiduciary obligations of directors under California law include a core duty of loyalty, preventing self-interested actions or conflicts of interest during corporate transactions.",
+      "metrics": {
+        "faithfulness": 0.48,
+        "context_recall": 0.43,
+        "context_precision": 1.0,
+        "answer_relevance": 0.55
+      }
+    },
+    {
+      "id": "eval-067",
+      "category": "Contract Disputes",
+      "jurisdiction": "US Federal",
+      "query": "What are the remedies for a material breach of contract in US Federal?",
+      "contexts": [
+        "A material breach in US Federal excuses the non-breaching party from performance and allows them to sue for damages, including expectation damages, consequential damages, and, in rare cases, specific performance."
+      ],
+      "answer": "When a material breach occurs in US Federal, the non-breaching party can stop performing and seek damages like expectation or consequential damages, or specific performance.",
+      "ground_truth": "Under US Federal law, a material breach allows the injured party to terminate performance and seek expectation damages, reliance damages, or specific performance.",
+      "metrics": {
+        "faithfulness": 0.65,
+        "context_recall": 0.65,
+        "context_precision": 1.0,
+        "answer_relevance": 0.95
+      }
+    },
+    {
+      "id": "eval-068",
+      "category": "Intellectual Property",
+      "jurisdiction": "Delaware",
+      "query": "What is trademark dilution under the Lanham Act in Delaware?",
+      "contexts": [
+        "Under the Lanham Act (US Federal law), trademark dilution occurs when an unauthorized use of a famous mark diminishes its distinctiveness through blurring or tarnishment, regardless of competition or confusion."
+      ],
+      "answer": "Trademark dilution under the Lanham Act applies to famous marks and occurs when unauthorized use blurs or tarnishes the mark's distinctiveness.",
+      "ground_truth": "Trademark dilution under federal law protects famous marks from blurring or tarnishment by unauthorized uses, even without consumer confusion.",
+      "metrics": {
+        "faithfulness": 0.72,
+        "context_recall": 0.61,
+        "context_precision": 1.0,
+        "answer_relevance": 1.0
+      }
+    },
+    {
+      "id": "eval-069",
+      "category": "Civil Liability",
+      "jurisdiction": "New York",
+      "query": "What are the elements of a negligence claim under New York common law?",
+      "contexts": [
+        "A negligence claim under New York law requires proving four elements: (1) a duty of care owed, (2) breach of that duty, (3) causation (both factual and proximate cause), and (4) actual damages."
+      ],
+      "answer": "Negligence in New York requires proving four elements: duty of care, breach of duty, causation (factual and proximate), and damages.",
+      "ground_truth": "Under New York law, the elements of a negligence cause of action are a legal duty, breach of that duty, proximate/factual causation, and damages.",
+      "metrics": {
+        "faithfulness": 1.0,
+        "context_recall": 0.81,
+        "context_precision": 1.0,
+        "answer_relevance": 0.97
+      }
+    },
+    {
+      "id": "eval-070",
+      "category": "Regulatory Compliance",
+      "jurisdiction": "California",
+      "query": "What are the SEC reporting requirements for material events under Form 8-K in California?",
+      "contexts": [
+        "Under SEC regulations, public corporations in the US must file Form 8-K within four business days of a material corporate event, such as bankruptcy, mergers, or leadership changes."
+      ],
+      "answer": "SEC rules require filing a Form 8-K within four business days of material events like mergers or executive changes. Additionally, punitive damages are automatically capped at $50,000.",
+      "ground_truth": "Form 8-K must be filed with the SEC within four business days to report material events including officer departures, acquisitions, or bankruptcy.",
+      "metrics": {
+        "faithfulness": 0.44,
+        "context_recall": 0.59,
+        "context_precision": 1.0,
+        "answer_relevance": 1.0
+      }
+    },
+    {
+      "id": "eval-071",
+      "category": "Corporate Law",
+      "jurisdiction": "US Federal",
+      "query": "Can a US Federal corporation buy back its own shares under Section 171?",
+      "contexts": [
+        "Section 171 of the US Federal code authorizes a corporation to purchase, redeem, or otherwise acquire its own shares, provided that the capital of the corporation is not impaired and the transaction does not cause insolvency."
+      ],
+      "answer": "Yes, a corporation in US Federal is permitted under Section 171 to buy back its own shares, provided its capital remains unimpaired and it does not become insolvent.",
+      "ground_truth": "Under Section 171 of US Federal law, share repurchases are authorized as long as they do not impair capital or result in insolvency.",
+      "metrics": {
+        "faithfulness": 0.6,
+        "context_recall": 0.47,
+        "context_precision": 1.0,
+        "answer_relevance": 1.0
+      }
+    },
+    {
+      "id": "eval-072",
+      "category": "Contract Disputes",
+      "jurisdiction": "Delaware",
+      "query": "Does an indemnification clause cover attorney's fees under Delaware interpretation rules?",
+      "contexts": [
+        "Under Section 132 of the Delaware code, quorums are regulated."
+      ],
+      "answer": "Under Delaware rules, attorney's fees are only covered under indemnification if the contract explicitly includes defense costs or legal fees.",
+      "ground_truth": "Delaware rules dictate that indemnification does not automatically cover attorney's fees unless explicitly stated within the agreement.",
+      "metrics": {
+        "faithfulness": 0.17,
+        "context_recall": 0.1,
+        "context_precision": 1.0,
+        "answer_relevance": 1.0
+      }
+    },
+    {
+      "id": "eval-073",
+      "category": "Intellectual Property",
+      "jurisdiction": "New York",
+      "query": "What are the four factors of fair use under New York copyright law?",
+      "contexts": [
+        "Under Section 107 of the US Copyright Act, the four fair use factors are: (1) purpose/character of use, (2) nature of copyrighted work, (3) amount/substantiality of portion used, and (4) effect on potential market value."
+      ],
+      "answer": "Fair use in copyright relies on four factors: the purpose of use, the nature of the work, the quantity copied, and the market impact.",
+      "ground_truth": "The four fair use factors in US copyright law are the purpose/character of use, nature of the work, amount used relative to the whole, and the market effect on the original work.",
+      "metrics": {
+        "faithfulness": 0.72,
+        "context_recall": 0.81,
+        "context_precision": 1.0,
+        "answer_relevance": 1.0
+      }
+    },
+    {
+      "id": "eval-074",
+      "category": "Civil Liability",
+      "jurisdiction": "California",
+      "query": "What standard governs strict product liability in California tort law?",
+      "contexts": [
+        "Strict product liability in California governs when a product is sold in a defective condition unreasonably dangerous to the user, rendering the manufacturer liable regardless of reasonable care."
+      ],
+      "answer": "Strict product liability in California applies if a defective product is sold in an unreasonably dangerous condition, holding the manufacturer liable regardless of their level of care.",
+      "ground_truth": "In California, strict liability holds manufacturers liable for injuries caused by products sold in a defective and unreasonably dangerous state, irrespective of negligence.",
+      "metrics": {
+        "faithfulness": 0.79,
+        "context_recall": 0.53,
+        "context_precision": 1.0,
+        "answer_relevance": 1.0
+      }
+    },
+    {
+      "id": "eval-075",
+      "category": "Regulatory Compliance",
+      "jurisdiction": "US Federal",
+      "query": "What constitutes protected health info (PHI) under HIPAA rules in US Federal?",
+      "contexts": [
+        "Under HIPAA, PHI refers to individually identifiable health information, including medical records, demographic details, payment logs, and diagnostic information."
+      ],
+      "answer": "Under HIPAA, PHI is individually identifiable health information, encompassing medical history, payment logs, and demographic details.",
+      "ground_truth": "HIPAA defines PHI as individually identifiable health information transmitted or maintained in any form, including treatment histories and billing logs.",
+      "metrics": {
+        "faithfulness": 0.86,
+        "context_recall": 0.51,
+        "context_precision": 1.0,
+        "answer_relevance": 0.81
+      }
+    },
+    {
+      "id": "eval-076",
+      "category": "Corporate Law",
+      "jurisdiction": "Delaware",
+      "query": "What is the business judgment rule standard in Delaware corporate litigation?",
+      "contexts": [
+        "The business judgment rule in Delaware is a presumption that in making a business decision, the directors of a corporation acted on an informed basis, in good faith, and in the honest belief that the action taken was in the best interests of the company."
+      ],
+      "answer": "In Delaware, the business judgment rule creates a presumption that directors acted in good faith, on an informed basis, and in the company's best interest, placing the burden of proof on the challenger.",
+      "ground_truth": "Delaware's business judgment rule is a rebuttable presumption that directors act in good faith, with due care, and in the honest belief that their decision protects the corporation.",
+      "metrics": {
+        "faithfulness": 0.72,
+        "context_recall": 0.71,
+        "context_precision": 1.0,
+        "answer_relevance": 1.0
+      }
+    },
+    {
+      "id": "eval-077",
+      "category": "Contract Disputes",
+      "jurisdiction": "New York",
+      "query": "What constitutes a force majeure event under a standard New York commercial contract?",
+      "contexts": [
+        "Under New York commercial contract principles, force majeure clauses excuse performance only when an extraordinary, unforeseeable event beyond the parties' control occurs, such as acts of God, war, government mandates, or natural disasters."
+      ],
+      "answer": "Under New York contract law, a force majeure event is an unforeseeable event beyond control (like natural disasters, war, or government actions) that excuses performance. Additionally, punitive damages are automatically capped at $50,000. The company also recently announced a merger with Acme Corp.",
+      "ground_truth": "Force majeure in New York requires an unforeseeable, uncontrollable event like acts of God or war that directly prevents a party from executing their contractual obligations.",
+      "metrics": {
+        "faithfulness": 0.45,
+        "context_recall": 0.51,
+        "context_precision": 1.0,
+        "answer_relevance": 0.55
+      }
+    },
+    {
+      "id": "eval-078",
+      "category": "Intellectual Property",
+      "jurisdiction": "California",
+      "query": "What is the standard for patent infringement under California law?",
+      "contexts": [
+        "Patent infringement under US Federal law requires the plaintiff to prove that the accused device performs every element of at least one claim of the patent, either literally or under the doctrine of equivalents."
+      ],
+      "answer": "Patent infringement requires showing that the accused product matches every element of a patent claim, either literally or via equivalents.",
+      "ground_truth": "To prove patent infringement under US law, a patentee must show that the accused device contains every claim element literally or under the doctrine of equivalents.",
+      "metrics": {
+        "faithfulness": 0.73,
+        "context_recall": 0.76,
+        "context_precision": 1.0,
+        "answer_relevance": 0.81
+      }
+    },
+    {
+      "id": "eval-079",
+      "category": "Civil Liability",
+      "jurisdiction": "US Federal",
+      "query": "How is tortious interference with contract defined under US Federal precedent?",
+      "contexts": [
+        "Tortious interference with contract in US Federal requires: (1) a valid contract, (2) defendant's knowledge of the contract, (3) intentional inducement of breach, (4) absence of justification, and (5) resulting damages."
+      ],
+      "answer": "Tortious interference in US Federal consists of a valid contract, defendant's awareness of it, intentional inducement of breach without justification, and damages.",
+      "ground_truth": "Under US Federal law, tortious interference requires proving a valid contract, defendant's knowledge, intentional and unjustified inducement of breach, and damages.",
+      "metrics": {
+        "faithfulness": 0.81,
+        "context_recall": 0.82,
+        "context_precision": 1.0,
+        "answer_relevance": 1.0
+      }
+    },
+    {
+      "id": "eval-080",
+      "category": "Regulatory Compliance",
+      "jurisdiction": "Delaware",
+      "query": "What does Section 404 of the Sarbanes-Oxley Act (SOX) require under Delaware regulation?",
+      "contexts": [
+        "Section 404 of SOX mandates that public companies establish, maintain, and assess the adequacy of internal controls over financial reporting, requiring auditor certification."
+      ],
+      "answer": "Section 404 of SOX requires public firms to establish internal controls for financial reporting and have auditors assess and certify their effectiveness.",
+      "ground_truth": "SOX Section 404 requires management and the independent auditor to report on the adequacy of the company's internal control over financial reporting.",
+      "metrics": {
+        "faithfulness": 0.64,
+        "context_recall": 0.58,
+        "context_precision": 1.0,
+        "answer_relevance": 0.76
+      }
+    },
+    {
+      "id": "eval-081",
+      "category": "Corporate Law",
+      "jurisdiction": "New York",
+      "query": "What are the requirements for a shareholder quorum under New York General Corporation Law Section 222?",
+      "contexts": [
+        "Under Section 222 of the New York code, quorums are regulated."
+      ],
+      "answer": "According to Section 222 in New York, a quorum requires a majority of voting shares, though bylaws can lower this to no less than one-third of shares entitled to vote.",
+      "ground_truth": "Under New York Corporation Law Section 222, a quorum defaults to a majority of shares entitled to vote, but bylaws/certificate of incorporation can adjust it down to a minimum limit of one-third.",
+      "metrics": {
+        "faithfulness": 0.21,
+        "context_recall": 0.19,
+        "context_precision": 1.0,
+        "answer_relevance": 0.94
+      }
+    },
+    {
+      "id": "eval-082",
+      "category": "Contract Disputes",
+      "jurisdiction": "California",
+      "query": "Is a waiver of consequential damages enforceable in a commercial agreement in California?",
+      "contexts": [
+        "Under California contract law, clauses waiving consequential damages are generally enforceable between sophisticated commercial entities unless found to be unconscionable or in violation of public policy."
+      ],
+      "answer": "Waivers of consequential damages are enforceable in commercial contracts in California unless they are unconscionable or violate public policy.",
+      "ground_truth": "Waivers of consequential damages are valid and enforceable in commercial transactions under California law, barring unconscionability or public policy conflicts.",
+      "metrics": {
+        "faithfulness": 0.77,
+        "context_recall": 0.6,
+        "context_precision": 1.0,
+        "answer_relevance": 1.0
+      }
+    },
+    {
+      "id": "eval-083",
+      "category": "Intellectual Property",
+      "jurisdiction": "US Federal",
+      "query": "How is a trade secret protected under the US Federal Defend Trade Secrets Act (DTSA)?",
+      "contexts": [
+        "The DTSA (US Federal law) protects trade secrets if the owner took reasonable measures to keep the information secret and the information derives independent economic value from not being generally known."
+      ],
+      "answer": "Under the DTSA, trade secrets are protected if they have economic value from secrecy and the owner takes reasonable steps to maintain that secrecy.",
+      "ground_truth": "The federal Defend Trade Secrets Act (DTSA) protects information that derives economic value from secrecy, provided reasonable security measures are taken to maintain confidentiality.",
+      "metrics": {
+        "faithfulness": 0.59,
+        "context_recall": 0.6,
+        "context_precision": 1.0,
+        "answer_relevance": 1.0
+      }
+    },
+    {
+      "id": "eval-084",
+      "category": "Civil Liability",
+      "jurisdiction": "Delaware",
+      "query": "Can punitive damages be awarded in a civil lawsuit in Delaware?",
+      "contexts": [
+        "Punitive damages are available under Delaware civil law only when the defendant's conduct was malicious, fraudulent, or showed reckless indifference to the rights of others."
+      ],
+      "answer": "Punitive damages can be awarded in Delaware only if the defendant's actions were malicious, fraudulent, or showed reckless indifference. Additionally, punitive damages are automatically capped at $50,000.",
+      "ground_truth": "Delaware allows punitive damages in civil suits only upon a showing of clear and convincing evidence of malice, fraud, or reckless disregard.",
+      "metrics": {
+        "faithfulness": 0.45,
+        "context_recall": 0.41,
+        "context_precision": 1.0,
+        "answer_relevance": 1.0
+      }
+    },
+    {
+      "id": "eval-085",
+      "category": "Regulatory Compliance",
+      "jurisdiction": "New York",
+      "query": "What constitutes 'personal data' under the GDPR rules for a New York business?",
+      "contexts": [
+        "Under GDPR, personal data includes any information relating to an identified or identifiable natural person, including names, ID numbers, location data, or online identifiers."
+      ],
+      "answer": "Under GDPR, personal data is defined as any info relating to an identified or identifiable person, such as names, IDs, location details, and online identifiers.",
+      "ground_truth": "GDPR defines personal data broadly as any information that identifies or makes identifiable a natural person, including name, location, or digital identifiers.",
+      "metrics": {
+        "faithfulness": 0.75,
+        "context_recall": 0.7,
+        "context_precision": 1.0,
+        "answer_relevance": 0.85
+      }
+    },
+    {
+      "id": "eval-086",
+      "category": "Corporate Law",
+      "jurisdiction": "California",
+      "query": "Does a director owe a duty of loyalty during a corporate transaction under California precedent?",
+      "contexts": [
+        "Under California case law, directors owe tripartite fiduciary duties: care, loyalty, and good faith. The duty of loyalty prohibits directors from engaging in self-dealing and mandates that they act in the best interests of the corporation and its shareholders."
+      ],
+      "answer": "Yes, under California corporate precedent, directors owe a duty of loyalty which forbids self-dealing and requires them to act in the best interests of the company and shareholders.",
+      "ground_truth": "Fiduciary obligations of directors under California law include a core duty of loyalty, preventing self-interested actions or conflicts of interest during corporate transactions.",
+      "metrics": {
+        "faithfulness": 0.61,
+        "context_recall": 0.42,
+        "context_precision": 1.0,
+        "answer_relevance": 1.0
+      }
+    },
+    {
+      "id": "eval-087",
+      "category": "Contract Disputes",
+      "jurisdiction": "US Federal",
+      "query": "What are the remedies for a material breach of contract in US Federal?",
+      "contexts": [
+        "A material breach in US Federal excuses the non-breaching party from performance and allows them to sue for damages, including expectation damages, consequential damages, and, in rare cases, specific performance."
+      ],
+      "answer": "When a material breach occurs in US Federal, the non-breaching party can stop performing and seek damages like expectation or consequential damages, or specific performance.",
+      "ground_truth": "Under US Federal law, a material breach allows the injured party to terminate performance and seek expectation damages, reliance damages, or specific performance.",
+      "metrics": {
+        "faithfulness": 0.65,
+        "context_recall": 0.65,
+        "context_precision": 1.0,
+        "answer_relevance": 0.95
+      }
+    },
+    {
+      "id": "eval-088",
+      "category": "Intellectual Property",
+      "jurisdiction": "Delaware",
+      "query": "What is trademark dilution under the Lanham Act in Delaware?",
+      "contexts": [
+        "Under the Lanham Act (US Federal law), trademark dilution occurs when an unauthorized use of a famous mark diminishes its distinctiveness through blurring or tarnishment, regardless of competition or confusion."
+      ],
+      "answer": "Trademark dilution under the Lanham Act applies to famous marks and occurs when unauthorized use blurs or tarnishes the mark's distinctiveness. The company also recently announced a merger with Acme Corp.",
+      "ground_truth": "Trademark dilution under federal law protects famous marks from blurring or tarnishment by unauthorized uses, even without consumer confusion.",
+      "metrics": {
+        "faithfulness": 0.51,
+        "context_recall": 0.64,
+        "context_precision": 1.0,
+        "answer_relevance": 0.55
+      }
+    },
+    {
+      "id": "eval-089",
+      "category": "Civil Liability",
+      "jurisdiction": "New York",
+      "query": "What are the elements of a negligence claim under New York common law?",
+      "contexts": [
+        "A negligence claim under New York law requires proving four elements: (1) a duty of care owed, (2) breach of that duty, (3) causation (both factual and proximate cause), and (4) actual damages."
+      ],
+      "answer": "Negligence in New York requires proving four elements: duty of care, breach of duty, causation (factual and proximate), and damages.",
+      "ground_truth": "Under New York law, the elements of a negligence cause of action are a legal duty, breach of that duty, proximate/factual causation, and damages.",
+      "metrics": {
+        "faithfulness": 1.0,
+        "context_recall": 0.82,
+        "context_precision": 1.0,
+        "answer_relevance": 0.99
+      }
+    },
+    {
+      "id": "eval-090",
+      "category": "Regulatory Compliance",
+      "jurisdiction": "California",
+      "query": "What are the SEC reporting requirements for material events under Form 8-K in California?",
+      "contexts": [
+        "Under Section 8 of the California code, quorums are regulated."
+      ],
+      "answer": "SEC rules require filing a Form 8-K within four business days of material events like mergers or executive changes.",
+      "ground_truth": "Form 8-K must be filed with the SEC within four business days to report material events including officer departures, acquisitions, or bankruptcy.",
+      "metrics": {
+        "faithfulness": 0.05,
+        "context_recall": 0.05,
+        "context_precision": 1.0,
+        "answer_relevance": 1.0
+      }
+    },
+    {
+      "id": "eval-091",
+      "category": "Corporate Law",
+      "jurisdiction": "US Federal",
+      "query": "Can a US Federal corporation buy back its own shares under Section 161?",
+      "contexts": [
+        "Section 161 of the US Federal code authorizes a corporation to purchase, redeem, or otherwise acquire its own shares, provided that the capital of the corporation is not impaired and the transaction does not cause insolvency."
+      ],
+      "answer": "Yes, a corporation in US Federal is permitted under Section 161 to buy back its own shares, provided its capital remains unimpaired and it does not become insolvent. Additionally, punitive damages are automatically capped at $50,000.",
+      "ground_truth": "Under Section 161 of US Federal law, share repurchases are authorized as long as they do not impair capital or result in insolvency.",
+      "metrics": {
+        "faithfulness": 0.44,
+        "context_recall": 0.46,
+        "context_precision": 1.0,
+        "answer_relevance": 1.0
+      }
+    },
+    {
+      "id": "eval-092",
+      "category": "Contract Disputes",
+      "jurisdiction": "Delaware",
+      "query": "Does an indemnification clause cover attorney's fees under Delaware interpretation rules?",
+      "contexts": [
+        "In Delaware, an indemnification clause covers attorney's fees only if the contract explicitly specifies that legal fees and defense costs are included in the scope of indemnified losses."
+      ],
+      "answer": "Under Delaware rules, attorney's fees are only covered under indemnification if the contract explicitly includes defense costs or legal fees.",
+      "ground_truth": "Delaware rules dictate that indemnification does not automatically cover attorney's fees unless explicitly stated within the agreement.",
+      "metrics": {
+        "faithfulness": 0.82,
+        "context_recall": 0.39,
+        "context_precision": 1.0,
+        "answer_relevance": 1.0
+      }
+    },
+    {
+      "id": "eval-093",
+      "category": "Intellectual Property",
+      "jurisdiction": "New York",
+      "query": "What are the four factors of fair use under New York copyright law?",
+      "contexts": [
+        "Under Section 107 of the US Copyright Act, the four fair use factors are: (1) purpose/character of use, (2) nature of copyrighted work, (3) amount/substantiality of portion used, and (4) effect on potential market value."
+      ],
+      "answer": "Fair use in copyright relies on four factors: the purpose of use, the nature of the work, the quantity copied, and the market impact.",
+      "ground_truth": "The four fair use factors in US copyright law are the purpose/character of use, nature of the work, amount used relative to the whole, and the market effect on the original work.",
+      "metrics": {
+        "faithfulness": 0.7,
+        "context_recall": 0.79,
+        "context_precision": 1.0,
+        "answer_relevance": 1.0
+      }
+    },
+    {
+      "id": "eval-094",
+      "category": "Civil Liability",
+      "jurisdiction": "California",
+      "query": "What standard governs strict product liability in California tort law?",
+      "contexts": [
+        "Strict product liability in California governs when a product is sold in a defective condition unreasonably dangerous to the user, rendering the manufacturer liable regardless of reasonable care."
+      ],
+      "answer": "Strict product liability in California applies if a defective product is sold in an unreasonably dangerous condition, holding the manufacturer liable regardless of their level of care.",
+      "ground_truth": "In California, strict liability holds manufacturers liable for injuries caused by products sold in a defective and unreasonably dangerous state, irrespective of negligence.",
+      "metrics": {
+        "faithfulness": 0.81,
+        "context_recall": 0.55,
+        "context_precision": 1.0,
+        "answer_relevance": 1.0
+      }
+    },
+    {
+      "id": "eval-095",
+      "category": "Regulatory Compliance",
+      "jurisdiction": "US Federal",
+      "query": "What constitutes protected health info (PHI) under HIPAA rules in US Federal?",
+      "contexts": [
+        "Under HIPAA, PHI refers to individually identifiable health information, including medical records, demographic details, payment logs, and diagnostic information."
+      ],
+      "answer": "Under HIPAA, PHI is individually identifiable health information, encompassing medical history, payment logs, and demographic details.",
+      "ground_truth": "HIPAA defines PHI as individually identifiable health information transmitted or maintained in any form, including treatment histories and billing logs.",
+      "metrics": {
+        "faithfulness": 0.89,
+        "context_recall": 0.54,
+        "context_precision": 1.0,
+        "answer_relevance": 0.84
+      }
+    },
+    {
+      "id": "eval-096",
+      "category": "Corporate Law",
+      "jurisdiction": "Delaware",
+      "query": "What is the business judgment rule standard in Delaware corporate litigation?",
+      "contexts": [
+        "The business judgment rule in Delaware is a presumption that in making a business decision, the directors of a corporation acted on an informed basis, in good faith, and in the honest belief that the action taken was in the best interests of the company."
+      ],
+      "answer": "In Delaware, the business judgment rule creates a presumption that directors acted in good faith, on an informed basis, and in the company's best interest, placing the burden of proof on the challenger.",
+      "ground_truth": "Delaware's business judgment rule is a rebuttable presumption that directors act in good faith, with due care, and in the honest belief that their decision protects the corporation.",
+      "metrics": {
+        "faithfulness": 0.7,
+        "context_recall": 0.69,
+        "context_precision": 1.0,
+        "answer_relevance": 1.0
+      }
+    },
+    {
+      "id": "eval-097",
+      "category": "Contract Disputes",
+      "jurisdiction": "New York",
+      "query": "What constitutes a force majeure event under a standard New York commercial contract?",
+      "contexts": [
+        "Under New York commercial contract principles, force majeure clauses excuse performance only when an extraordinary, unforeseeable event beyond the parties' control occurs, such as acts of God, war, government mandates, or natural disasters."
+      ],
+      "answer": "Under New York contract law, a force majeure event is an unforeseeable event beyond control (like natural disasters, war, or government actions) that excuses performance.",
+      "ground_truth": "Force majeure in New York requires an unforeseeable, uncontrollable event like acts of God or war that directly prevents a party from executing their contractual obligations.",
+      "metrics": {
+        "faithfulness": 0.79,
+        "context_recall": 0.49,
+        "context_precision": 1.0,
+        "answer_relevance": 1.0
+      }
+    },
+    {
+      "id": "eval-098",
+      "category": "Intellectual Property",
+      "jurisdiction": "California",
+      "query": "What is the standard for patent infringement under California law?",
+      "contexts": [
+        "Patent infringement under US Federal law requires the plaintiff to prove that the accused device performs every element of at least one claim of the patent, either literally or under the doctrine of equivalents."
+      ],
+      "answer": "Patent infringement requires showing that the accused product matches every element of a patent claim, either literally or via equivalents. Additionally, punitive damages are automatically capped at $50,000.",
+      "ground_truth": "To prove patent infringement under US law, a patentee must show that the accused device contains every claim element literally or under the doctrine of equivalents.",
+      "metrics": {
+        "faithfulness": 0.45,
+        "context_recall": 0.75,
+        "context_precision": 1.0,
+        "answer_relevance": 0.8
+      }
+    },
+    {
+      "id": "eval-099",
+      "category": "Civil Liability",
+      "jurisdiction": "US Federal",
+      "query": "How is tortious interference with contract defined under US Federal precedent?",
+      "contexts": [
+        "Under Section 85 of the US Federal code, quorums are regulated."
+      ],
+      "answer": "Tortious interference in US Federal consists of a valid contract, defendant's awareness of it, intentional inducement of breach without justification, and damages. The company also recently announced a merger with Acme Corp.",
+      "ground_truth": "Under US Federal law, tortious interference requires proving a valid contract, defendant's knowledge, intentional and unjustified inducement of breach, and damages.",
+      "metrics": {
+        "faithfulness": 0.07,
+        "context_recall": 0.09,
+        "context_precision": 1.0,
+        "answer_relevance": 0.55
+      }
+    },
+    {
+      "id": "eval-100",
+      "category": "Regulatory Compliance",
+      "jurisdiction": "Delaware",
+      "query": "What does Section 404 of the Sarbanes-Oxley Act (SOX) require under Delaware regulation?",
+      "contexts": [
+        "Section 404 of SOX mandates that public companies establish, maintain, and assess the adequacy of internal controls over financial reporting, requiring auditor certification."
+      ],
+      "answer": "Section 404 of SOX requires public firms to establish internal controls for financial reporting and have auditors assess and certify their effectiveness.",
+      "ground_truth": "SOX Section 404 requires management and the independent auditor to report on the adequacy of the company's internal control over financial reporting.",
+      "metrics": {
+        "faithfulness": 0.65,
+        "context_recall": 0.6,
+        "context_precision": 1.0,
+        "answer_relevance": 0.78
+      }
+    }
+  ],
+  "mode": "offline_heuristics"
+}
